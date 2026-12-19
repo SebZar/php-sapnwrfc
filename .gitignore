@@ -34,6 +34,7 @@ missing
 mkinstalldirs
 modules/
 run-tests.php
+php_test_results_*.txt
 *.dep
 *.info
 *.gcno
