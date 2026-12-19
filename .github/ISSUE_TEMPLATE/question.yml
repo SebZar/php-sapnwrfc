@@ -1,0 +1,32 @@
+name: Question
+description: Ask about installation, configuration or usage of the extension.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before you ask, please check the [README](https://github.com/SebZar/php-sapnwrfc#readme), the [examples](https://github.com/SebZar/php-sapnwrfc/tree/main/examples) and the [existing issues](https://github.com/SebZar/php-sapnwrfc/issues?q=is%3Aissue).
+
+        **Do not post passwords, hostnames, client numbers or other connection details.** Replace them with placeholders.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What do you want to do, and where are you stuck?
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried
+      description: Code, configuration or commands you used, and the result or error message.
+      render: php
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Extension version, PHP version (TS or NTS), SAP NW RFC SDK version, operating system.
+      placeholder: "2.2.0, PHP 8.4.27 NTS, SDK 7.50 PL 20, Windows Server 2022"

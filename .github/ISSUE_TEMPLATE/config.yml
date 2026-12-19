@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/SebZar/php-sapnwrfc/security/advisories/new
+    about: Report security problems privately, not in a public issue.
+  - name: README and installation guide
+    url: https://github.com/SebZar/php-sapnwrfc#readme
+    about: Installation on Windows and Linux, supported versions, API overview.
+  - name: SAP NW RFC SDK download and support
+    url: https://me.sap.com/notes/2573790
+    about: SAP Note 2573790 covers download and support of the SDK itself (SAP account required).

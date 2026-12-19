@@ -298,7 +298,7 @@ set `SAPNWRFC_ONLINE=1`. Tests that need custom ABAP function modules additional
 
 - Changes per version: [`CHANGELOG.md`](CHANGELOG.md)
 - License: MIT, see [`LICENSE`](LICENSE)
-- Contributions are welcome. Open an issue or a pull request.
+- Questions, bug reports and pull requests are welcome, see [`CONTRIBUTING.md`](CONTRIBUTING.md). Security problems: [`SECURITY.md`](SECURITY.md)
 
 This project is a fork of [gkralik/php7-sapnwrfc](https://github.com/gkralik/php7-sapnwrfc) by
 Gregor Kralik, which in turn is a rewrite of Piers Harding's

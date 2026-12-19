@@ -1,0 +1,113 @@
+name: Bug report
+description: The extension crashes, fails to build or load, or returns wrong data.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please search the [existing issues](https://github.com/SebZar/php-sapnwrfc/issues?q=is%3Aissue) first.
+
+        **Do not post passwords, hostnames, client numbers or other connection details.** Replace them with placeholders.
+        Security problems go to a [private security advisory](https://github.com/SebZar/php-sapnwrfc/security/advisories/new), not to a public issue.
+
+  - type: input
+    id: extension-version
+    attributes:
+      label: Extension version
+      description: Output of `php -r "echo SAPNWRFC\Connection::version();"`, or the release zip name, or the git commit.
+      placeholder: "2.2.0"
+    validations:
+      required: true
+
+  - type: input
+    id: php-version
+    attributes:
+      label: PHP version
+      description: Output of `php -v`. Include TS or NTS.
+      placeholder: "8.4.27 NTS x64"
+    validations:
+      required: true
+
+  - type: input
+    id: sdk-version
+    attributes:
+      label: SAP NW RFC SDK version
+      description: Output of `php -r "echo SAPNWRFC\Connection::rfcVersion();"`, or the patch level of the SDK zip.
+      placeholder: "7.50 patch level 20"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: os-details
+    attributes:
+      label: OS and web server details
+      description: OS version, web server and how PHP runs (CLI, PHP-FPM, Apache mod_php, FastCGI, IIS, Docker image).
+      placeholder: "Windows Server 2022, Apache 2.4 with mod_fcgid"
+
+  - type: dropdown
+    id: install-source
+    attributes:
+      label: How did you install the extension?
+      options:
+        - Prebuilt DLL from the releases of this repository
+        - Built from source
+        - Other (please describe below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happens?
+      description: Describe the problem. Include the full error message or exception.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: |
+        A minimal PHP script, and if relevant the ABAP function module or its interface (parameters and types).
+        A short example saves a lot of time.
+      render: php
+    validations:
+      required: true
+
+  - type: textarea
+    id: error-info
+    attributes:
+      label: Error info and logs
+      description: |
+        Output of `$e->getErrorInfo()` for a `SAPNWRFC\Exception`, the build output, crash logs or `dev_rfc.log`.
+        Remove connection details before posting.
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues.
+          required: true
+        - label: I removed passwords, hostnames and other connection details from this report.
+          required: true
