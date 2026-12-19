@@ -56,7 +56,7 @@ static void sapnwrfc_throw_rfc_exception(zend_class_entry *ce, RFC_ERROR_INFO er
             add_assoc_str(&info, "abapMsgV3", sapuc_to_zend_string(error_info.abapMsgV3));
             add_assoc_str(&info, "abapMsgV4", sapuc_to_zend_string(error_info.abapMsgV4));
             break;
-        case RFC_OK: // LCOV_EXCL_START
+        case OK: // LCOV_EXCL_START
             zval_ptr_dtor(&info);
             zend_error(E_ERROR, "Internal error: exception handler called for RFC_OK");
             return;

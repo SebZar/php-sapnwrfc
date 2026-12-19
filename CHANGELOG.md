@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 Possibly breaking changes are marked with **BC break**.
 
 ## [Unreleased]
+### Fixed
+- Compiler warning C5286 in the exception handler: the error group switch used `RFC_OK` instead of `OK` (same value, no change in behaviour)
 
 ## [2.2.0] - 2026-10-22
 ### Added
