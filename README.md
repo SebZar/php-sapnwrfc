@@ -38,13 +38,13 @@ echo $result['ECHOTEXT'];   // Hello SAP
 - UTF-8 on the PHP side, SAP Unicode on the SAP side
 - Exceptions with the full RFC error information (`getErrorInfo()`)
 - Function descriptions, parameter activation, SSO tickets, tracing
-- Prebuilt Windows DLLs for PHP 8.2 to 8.5, TS and NTS
+- Prebuilt Windows DLLs for PHP 8.2 to 8.6, TS and NTS
 
 ## Supported versions
 
 | | |
 |---|---|
-| PHP | 8.2, 8.3, 8.4, 8.5; 8.6 from source (built against 8.6.0RC4) |
+| PHP | 8.2, 8.3, 8.4, 8.5, 8.6 (DLLs built against 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) |
 | SAP NW RFC SDK | 7.50 (built with patch level 20) |
 | Platforms | Windows x64 (prebuilt DLLs), Linux x64 (build from source) |
 
@@ -57,7 +57,7 @@ offline test suite. Tests against a live SAP system need your own system, see [T
 
 Download the zip for your PHP version from the
 [releases](https://github.com/SebZar/php-sapnwrfc/releases), e.g.
-`php_sapnwrfc-2.2.0+php.8.5.12-vs17-x64.zip`. Each zip contains two DLLs:
+`php_sapnwrfc-2.2.0+php.8.5.14-vs17-x64.zip`. Each zip contains two DLLs:
 
 | DLL | For |
 |-----|-----|
@@ -126,10 +126,10 @@ with the matching Visual Studio toolset for each:
 ```
 build\
 ├── php\
-│   ├── php-8.5.12-Win32-vs17-x64.zip
-│   ├── php-8.5.12-nts-Win32-vs17-x64.zip
-│   ├── php-devel-pack-8.5.12-Win32-vs17-x64.zip
-│   ├── php-devel-pack-8.5.12-nts-Win32-vs17-x64.zip
+│   ├── php-8.5.14-Win32-vs17-x64.zip
+│   ├── php-8.5.14-nts-Win32-vs17-x64.zip
+│   ├── php-devel-pack-8.5.14-Win32-vs17-x64.zip
+│   ├── php-devel-pack-8.5.14-nts-Win32-vs17-x64.zip
 │   ├── ...                                   ← same four zips for every other PHP version
 │   └── php-sdk-binary-tools-php-sdk-2.7.1.zip
 └── sap\
@@ -142,7 +142,7 @@ cd build
 ```
 
 The DLLs land in `build\output\`, e.g.
-`php_sapnwrfc-2.2.0+php.8.5.12-ts-vs17-x64.sdk.7540.719.35.dll`.
+`php_sapnwrfc-2.2.0+php.8.5.14-ts-vs17-x64.sdk.7540.719.35.dll`.
 [`build/build-windows.md`](build/build-windows.md) describes the prerequisites, the full folder
 layout and all options; [`build/publish-github-release.md`](build/publish-github-release.md)
 describes how the DLLs are published as a release.
